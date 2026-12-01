@@ -105,11 +105,11 @@ _출처_
 >  
 > - Red Hat Satellite를 사용하거나 프록시 서버를 통해 방화벽으로 변환하는 경우 다음 연결에 액세스할 수 있는지 확인합니다.  
 >  
->     - [<https://cdn.redhat.com](https://cdn.redhat.com>)  
->     - [<https://cdn-public.redhat.com](https://cdn-public.redhat.com>)  
->     - [<https://subscription.rhsm.redhat.com](https://subscription.rhsm.redhat.com>) - 방화벽이 있는 시스템에만 필요  
+>     - <https://cdn.redhat.com>  
+>     - <https://cdn-public.redhat.com>  
+>     - <https://subscription.rhsm.redhat.com> - 방화벽이 있는 시스템에만 필요  
 >     - HTTPS://*.akamaiedge.net - 방화벽이 있는 시스템에만 필요  
->     - [<https://cert.console.redhat.com](https://cert.console.redhat.com>)  
+>     - <https://cert.console.redhat.com>  
 >
 
 ### 4-1) 전환 절차
